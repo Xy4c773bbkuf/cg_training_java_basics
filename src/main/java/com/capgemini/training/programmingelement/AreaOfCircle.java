@@ -2,17 +2,23 @@ package com.capgemini.training.programmingelement;
 
 import java.util.Scanner;
 
-public class AreaOfCircle{
-    public static void main(String[] args){
-        try (Scanner sc = new Scanner(System.in)) {
+/**
+ * Calculates the area of a circle from a user-provided radius.
+ *
+ * @author Shantanu
+ * @since 22-12-2026
+ */
+public class AreaOfCircle {
+
+    private static final double PI = 3.14;
+
+    public static void main(String[] args) {
+        try (Scanner scanner = new Scanner(System.in)) {
             System.out.print("Enter the Radius : ");
-            double Rad = sc.nextDouble();
+            double radius = scanner.nextDouble();
 
-            final double PI = 3.14;
-
-            double Area = PI * Rad * Rad;
-
-            System.out.printf("The Area of Circle is : %.2f", Area);
+            double area = PI * radius * radius;
+            System.out.printf("The Area of Circle is : %.2f%n", area);
         }
     }
 }
