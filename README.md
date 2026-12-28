@@ -5,10 +5,12 @@ Daily practice and assignments from the Capgemini training.
 ## Branches
 - `main`: overview and daily log
 - `dev`: empty project skeleton
-- `feature/*`: topic-wise solutions
+- `feature/core-programming`: solutions in topic-wise folders
 
 ## Daily log
-| Date | Branch | Work done | Issues faced |
+| Date | Topic folder | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 22-12-2026 | feature/programming-element | Practice programs (AreaOfCircle, CylinderVolume, FahrenheitToCelsius, SimpleInterest, Main, sum) | None |
-| 23-12-2026 | feature/programming-element | Restructured repository to Maven standard and moved practice programs to feature branch | None |
+| 22-12-2026 | programmingelement | Practice programs (AreaOfCircle, CylinderVolume, FahrenheitToCelsius, Main, SimpleInterest, Sum) | None |
+| 23-12-2026 | programmingelement | Restructured repository to Maven standard | None |
+| 25-12-2026 | controlflow | Practice programs (ArmstrongNumber, Bmi, CalculatorUsingSwitchCase, CanVote, DigitsInAnInteger, DivisibleByFive, Factorial, HarshadNumber, LargestOfThreeNumbers, PrimeNumber, WhileCountdown) | None |
+| 28-12-2026 | programmingelement, controlflow | Migrated to `feature/core-programming` branch with topic folders, Javadoc class headers, and coding standards | None |
